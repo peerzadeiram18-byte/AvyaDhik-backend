@@ -1,4 +1,7 @@
 node_modules
 .env
 data/
-*.log
+*.lognode_modules/
+.env
+.env.*
+!.env.example
